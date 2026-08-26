@@ -1,0 +1,6 @@
+{
+  "buildCommand": "npm run build && node export-vercel-static.mjs",
+  "outputDirectory": "dist/client",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
